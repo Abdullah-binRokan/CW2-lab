@@ -3,8 +3,6 @@
 #include <stdio.h>
 #include <string.h>
 
-int string_length(string s);
-
 int main(void)
 {
     printf("---------------- uppercase manually ----------\n");
@@ -23,7 +21,7 @@ int main(void)
     printf("----------- uppercase using ctype lib ---------\n");
     // Prompt for user's name
     string u = get_string("before: ");
-    for (int j=0, length = strlen(u); j < length; j++)
+    for (int j = 0, length = strlen(u); j < length; j++)
     {
         u[j] = toupper(u[j]);
     }
